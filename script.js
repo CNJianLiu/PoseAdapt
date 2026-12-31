@@ -4,7 +4,7 @@ const demos={
  pour:{title:'Pour Water in Mug',description:'Orient the bottle. Align with the mug. Turn geometric guidance into a coordinated pour.',tag:'Orientation + transfer',count:17},
  duck:{title:'Duck Docking',description:'Bring the duck into alignment with its docking target through a pose-guided approach.',tag:'Target-relative alignment',count:10},
  flower:{title:'Water Flower',description:'Coordinate grasping, transport, and controlled pouring to water the flower.',tag:'Tool use + pouring',count:15},
- peg:{title:'Peg-in-Hole Assembly',description:'Align and insert a peg. Tight geometric tolerances make this the most challenging real-world task.',tag:'Precision insertion',count:4}
+ peg:{title:'Peg-in-Hole Assembly',description:'Align and insert a peg. PoseAdapt records 4 successes in 20 trials, its lowest count among the five real-world tasks.',tag:'Precision insertion',count:4}
 };
 const video=document.getElementById('main-video');
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
